@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Data — Neer, Ralla Cheruvu</title>
+  <meta name="description" content="Open water-quality readings for Ralla Cheruvu: dissolved oxygen, pH, turbidity and bird counts, with method, caveats and a downloadable demo CSV.">
+  <meta name="theme-color" content="#0A120F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A120F'/%3E%3Cpath d='M10 43h44M10 49h44' stroke='%23C8F24E' stroke-width='3'/%3E%3Ctext x='32' y='33' font-family='Georgia,serif' font-size='27' fill='%23E9E3D2' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="Live Data — Neer">
+  <meta property="og:description" content="Dissolved oxygen, pH, turbidity and bird counts for Ralla Cheruvu — with caveats, method and raw readings.">
+  <meta property="og:image" content="og.svg">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="main.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Dataset","name":"Ralla Cheruvu surface water readings 2026","description":"Illustrative fortnightly surface readings of dissolved oxygen, pH, turbidity and monthly bird counts collected by trained volunteers at Ralla Cheruvu, west Hyderabad.","creator":{"@type":"Organization","name":"Neer Collective"},"temporalCoverage":"2026-01/2026-12","spatialCoverage":{"@type":"Place","name":"Ralla Cheruvu, Hyderabad"},"variableMeasured":["Dissolved oxygen","pH","Turbidity","Bird count"],"isAccessibleForFree":true,"distribution":{"@type":"DataDownload","contentUrl":"raw-readings-demo.csv","encodingFormat":"text/csv"}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="edge" aria-hidden="true"><span>Ralla Cheruvu · 17.4126° N · 78.4026° E · Field log 2021—2026</span></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html" aria-label="Neer — home"><b>NEER</b><small>Ralla Cheruvu · since 2021</small></a>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="index.html"><i>00</i>Home</a>
+      <a href="lake.html"><i>01</i>The Lake</a>
+      <a href="plan.html"><i>02</i>Plan</a>
+      <a href="data.html" aria-current="page"><i>03</i>Data</a>
+      <a href="volunteer.html"><i>04</i>Volunteer</a>
+      <a href="notes.html"><i>05</i>Field Notes</a>
+      <a href="contact.html"><i>06</i>Contact</a>
+    </nav>
+    <div class="topbar-meta">
+      <span class="live"><b></b>Field log · Dec 2026</span>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-nav-toggle><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <svg class="contour-bg" viewBox="0 0 1440 620" preserveAspectRatio="none" aria-hidden="true" data-draw="contours">
+        <path class="draw" d="M-60 580 C 110 500 250 530 390 460 C 530 390 670 450 810 380 C 950 310 1090 360 1230 290 C 1340 235 1420 250 1500 200"/>
+        <path class="draw" d="M-60 550 C 100 470 240 500 380 430 C 520 360 660 420 800 350 C 940 280 1080 330 1220 260 C 1330 205 1410 220 1500 170"/>
+        <path class="draw" d="M-60 520 C 90 440 230 470 370 400 C 510 330 650 390 790 320 C 930 250 1070 300 1210 230 C 1320 175 1410 190 1500 140"/>
+        <circle class="draw" cx="1180" cy="140" r="76"/>
+        <circle class="draw" cx="1180" cy="140" r="118"/>
+      </svg>
+      <div class="wrap">
+        <span class="tag">Live data · 03</span>
+        <h1>Numbers, with their <em>caveats</em> attached.</h1>
+        <p class="lede">Surface readings from three fixed points, taken by trained volunteers every fortnight and split-sampled to a university lab once a month. Every number below can be traced to a sheet, and every sheet can be wrong.</p>
+        <div class="page-meta">
+          <span>Last updated <b>06 Dec 2026 · 09:42</b></span>
+          <span>Next sample <b>19 Dec 2026</b></span>
+          <span>Verified by <b>Ecology Lab, UoH (demo)</b></span>
+          <span class="acid">Completeness <b>26 / 26 fortnights</b></span>
+        </div>
+      </div>
+    </header>
+
+    <section class="section dash dark">
+      <div class="wrap">
+        <div class="dash-top">
+          <div>
+            <span class="tag">Dashboard · RC-26</span>
+            <h2>At a glance, <em>not</em> at a verdict.</h2>
+          </div>
+          <div class="dash-meta">
+            <b>● Sample RC-09 · 06 Dec 2026 · 07:10</b><br>
+            Measured by 12 trained volunteers<br>
+            Split sample verified 08 Dec 2026
+          </div>
+        </div>
+
+        <div class="metrics">
+          <div class="metric">
+            <span class="metric-label">Dissolved oxygen</span>
+            <div class="metric-value">5.8<em>mg/L</em></div>
+            <div class="metric-foot"><span class="trend good">+0.4 vs Nov</span><span>target ≥ 6.5</span></div>
+          </div>
+          <div class="metric">
+            <span class="metric-label">pH</span>
+            <div class="metric-value">7.4<em>pH</em></div>
+            <div class="metric-foot"><span class="trend flat">stable vs Nov</span><span>range 6.5–8.5</span></div>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Turbidity</span>
+            <div class="metric-value">18<em>NTU</em></div>
+            <div class="metric-foot"><span class="trend good">−3 vs Nov</span><span>target ≤ 10</span></div>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Bird count</span>
+            <div class="metric-value">46<em>species</em></div>
+            <div class="metric-foot"><span class="trend good">+2 vs Nov</span><span>30-min route</span></div>
+          </div>
+        </div>
+
+        <div class="chart-top">
+          <h3>Twelve months, three views.</h3>
+          <span>Jan–Dec 2026 · surface samples<br>Charts pause at the edge of what the data can say</span>
+        </div>
+
+        <div class="chart-grid-two">
+          <article class="chart-card wide">
+            <div class="chart-head">
+              <h4>Dissolved oxygen over twelve months</h4>
+              <span>mg/L · higher is better</span>
+            </div>
+            <div class="chart" data-chart="do" role="img" aria-label="Line chart of dissolved oxygen from January to December 2026, rising from 4.2 to 5.8 milligrams per litre with a monsoon dip in July.">
+              <p class="muted">This chart needs JavaScript. The monthly readings are listed in the data table below.</p>
+            </div>
+            <div class="chart-legend"><span><i></i>Dissolved oxygen</span><span><i class="hatch"></i>Target 6.5</span></div>
+            <p class="chart-note">Summary: DO rose from 4.2 mg/L in January to 5.8 mg/L in December. The July dip (4.2) follows heavy inflow and is visible in the turbidity series too. A single month is weather; twelve months is closer to a trend.</p>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-head">
+              <h4>Bird count by month</h4>
+              <span>species · 30-minute route</span>
+            </div>
+            <div class="chart" data-chart="birds" role="img" aria-label="Bar chart of bird species counts by month in 2026, from 24 in January to 46 in December.">
+              <p class="muted">This chart needs JavaScript. The monthly counts are listed in the data table below.</p>
+            </div>
+            <div class="chart-legend"><span><i class="glacier"></i>Species seen</span><span><i style="background:var(--acid)"></i>Current month</span></div>
+            <p class="chart-note">Summary: 24 species in January, 46 in December. The route changed once, in March, and the count jumped by four the same month — treat part of the rise as effort, not ecology.</p>
+          </article>
+
+          <article class="chart-card">
+            <div class="chart-head">
+              <h4>Turbidity over twelve months</h4>
+              <span>NTU · lower is better</span>
+            </div>
+            <div class="chart" data-chart="turbidity" role="img" aria-label="Line chart of turbidity from January to December 2026, falling from 39 to 18 nephelometric turbidity units with a monsoon rise in July.">
+              <p class="muted">This chart needs JavaScript. The monthly readings are listed in the data table below.</p>
+            </div>
+            <div class="chart-legend"><span><i class="glacier"></i>Turbidity</span><span><i class="clay"></i>Monsoon</span></div>
+            <p class="chart-note">Summary: 39 NTU in January, 18 in December. The July spike to 43 was sampled the morning after a 38 mm rain event and is kept, not smoothed. The target of 10 NTU has not been met.</p>
+          </article>
+        </div>
+
+        <details class="data-table">
+          <summary>Read the data table (12 rows)</summary>
+          <div class="table-wrap" style="margin-top:10px">
+            <table class="data">
+              <caption>Monthly surface readings, Ralla Cheruvu, 2026. Illustrative demo data.</caption>
+              <thead>
+                <tr><th scope="col">Month</th><th scope="col">DO mg/L</th><th scope="col">pH</th><th scope="col">Turbidity NTU</th><th scope="col">Birds (spp.)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Jan</td><td>4.2</td><td>7.6</td><td>39</td><td>24</td></tr>
+                <tr><td>Feb</td><td>4.6</td><td>7.5</td><td>36</td><td>28</td></tr>
+                <tr><td>Mar</td><td>3.9</td><td>7.4</td><td>34</td><td>31</td></tr>
+                <tr><td>Apr</td><td>4.4</td><td>7.5</td><td>31</td><td>35</td></tr>
+                <tr><td>May</td><td>5.0</td><td>7.6</td><td>29</td><td>38</td></tr>
+                <tr><td>Jun</td><td>4.7</td><td>7.3</td><td>35</td><td>34</td></tr>
+                <tr><td>Jul</td><td>4.2</td><td>7.2</td><td>43</td><td>29</td></tr>
+                <tr><td>Aug</td><td>4.8</td><td>7.3</td><td>40</td><td>27</td></tr>
+                <tr><td>Sep</td><td>5.2</td><td>7.4</td><td>30</td><td>33</td></tr>
+                <tr><td>Oct</td><td>5.5</td><td>7.4</td><td>24</td><td>41</td></tr>
+                <tr><td>Nov</td><td>5.4</td><td>7.4</td><td>21</td><td>44</td></tr>
+                <tr><td>Dec</td><td>5.8</td><td>7.4</td><td>18</td><td>46</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section method">
+      <div class="wrap method-grid">
+        <div class="method-copy">
+          <span class="tag">Method</span>
+          <h2>How a number gets here.</h2>
+          <p>Six steps, one lab, and a rule that nobody edits a reading after it is published. Equipment is shared; training is a two-hour session plus one supervised sample.</p>
+          <div class="download-row">
+            <a class="btn btn-ink" href="raw-readings-demo.csv" download>Raw readings · demo CSV <span class="arw" aria-hidden="true">↓</span></a>
+            <p>26 fortnights, three points, flagged outliers included. 4 KB. Illustrative data only.</p>
+          </div>
+        </div>
+        <div>
+          <div class="steps">
+            <div class="step">
+              <div>
+                <h4>Fixed points, fixed time</h4>
+                <p>North bund (RC-09), west arm (RC-11) and outlet (RC-12), sampled between 07:00 and 08:30 before the lake is disturbed.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>Instruments, calibrated</h4>
+                <p>YSI ProODO for dissolved oxygen, Hanna HI98194 for pH and temperature, portable turbidity meter. Calibrated monthly; calibration sheets photographed.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>Surface grab, two readings</h4>
+                <p>Bottle at 0.3 m, rinsed three times, two readings averaged. Depth is noted because a surface number is not a lake number.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>Split sample to the lab</h4>
+                <p>One sample a month goes to the Ecology Lab, University of Hyderabad (demo partner). The lab result is published alongside ours, including when they disagree.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>Publish within 48 hours</h4>
+                <p>Entered from the photographed field sheet, flagged if anomalous, never interpolated. Missing weeks stay missing.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div>
+                <h4>Keep the outliers</h4>
+                <p>The July turbidity spike and the March DO dip are both real readings. They remain in the series and in the CSV.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="caveat-box">
+            <h3>Three things this data cannot tell you</h3>
+            <ul>
+              <li><strong>Depth.</strong> These are single-point surface samples, not depth-integrated profiles. Bottom oxygen may be much lower, especially in summer.</li>
+              <li><strong>Time.</strong> There is a monsoon gap in July–August 2025, and no continuous sensor. A good week is a snapshot, not a trend.</li>
+              <li><strong>Cause.</strong> A rising bird count may reflect more birds, more observers, or a route change. We report the number and the caveat together.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="tag">Get involved</span>
+            <h2>Become a citizen scientist.</h2>
+          </div>
+          <div class="head-side">
+            <p>Two hours of training, one supervised sample, then a fortnightly slot on the rota. You do not need a science degree. You do need to write down what the instrument actually says.</p>
+            <div class="btn-row" style="margin-top:18px">
+              <a class="btn btn-acid" href="volunteer.html">Join the data crew <span class="arw" aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="contact.html">Ask a question <span class="arw" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <nav class="pager" aria-label="Page navigation">
+          <a href="plan.html"><span aria-hidden="true">←</span> Restoration plan</a>
+          <a class="next" href="volunteer.html">Volunteer <span aria-hidden="true">→</span></a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-word" aria-hidden="true">NEER</div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p>A public field journal for Ralla Cheruvu, a 22-acre urban lake in west Hyderabad. Science, volunteers, and the awkward middle of restoration.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="lake.html">The lake</a>
+          <a href="plan.html">Restoration plan</a>
+          <a href="data.html">Live data</a>
+          <a href="volunteer.html">Volunteer</a>
+          <a href="notes.html">Field notes</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Find us</h4>
+          <p>North bund gate<br>Ralla Cheruvu<br>Road No. 12<br>West Hyderabad 500086</p>
+        </div>
+        <div class="footer-col">
+          <h4>Coordinates</h4>
+          <p>17.4126° N<br>78.4026° E<br><br>hello@neer.example<br>press@neer.example</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Neer Collective · A design demo</span>
+        <span class="demo-dot">Fictional place, readings and outcomes. Forms do not submit.</span>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

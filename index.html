@@ -3,54 +3,417 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Temp 8 — Placeholder</title>
-  <meta name="theme-color" content="#FBF6EF">
-  <style>
-    :root{--paper:#FBF6EF;--ink:#2C2420;--muted:#7A6A5E;--terracotta:#D96C4F;--marigold:#E9A23B}
-    *{box-sizing:border-box}
-    html,body{height:100%}
-    body{
-      margin:0;display:grid;place-items:center;padding:24px;
-      background:
-        radial-gradient(60vw 60vw at 85% -10%, rgba(233,162,59,.18), transparent 70%),
-        radial-gradient(50vw 50vw at 0% 110%, rgba(217,108,79,.14), transparent 70%),
-        var(--paper);
-      color:var(--ink);
-      font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
-    }
-    .card{
-      width:min(560px,100%);text-align:center;padding:56px 36px;
-      background:rgba(255,255,255,.72);backdrop-filter:blur(8px);
-      border:1px solid rgba(44,36,32,.08);border-radius:28px;
-      box-shadow:0 30px 60px -30px rgba(44,36,32,.35);
-    }
-    .badge{
-      display:inline-block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;
-      font-weight:700;color:var(--terracotta);margin-bottom:20px;
-    }
-    h1{
-      font-family:Georgia,"Times New Roman",serif;font-weight:400;
-      font-size:clamp(40px,9vw,68px);line-height:1;margin:0 0 18px;
-    }
-    h1 em{font-style:italic;color:var(--terracotta)}
-    p{color:var(--muted);font-size:16px;line-height:1.7;margin:0 auto 28px;max-width:40ch}
-    a{
-      display:inline-block;text-decoration:none;font-weight:700;font-size:15px;
-      color:#fff;background:linear-gradient(135deg,var(--terracotta),var(--marigold));
-      padding:14px 26px;border-radius:999px;
-      box-shadow:0 12px 24px -10px rgba(217,108,79,.7);
-      transition:transform .2s ease, box-shadow .2s ease;
-    }
-    a:hover{transform:translateY(-2px);box-shadow:0 18px 30px -12px rgba(217,108,79,.8)}
-    .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--marigold);margin:0 3px}
-  </style>
+  <title>Neer — a lake is a neighbour, not a backdrop</title>
+  <meta name="description" content="Neer is a citizen-led restoration collective for Ralla Cheruvu, a 22-acre urban lake in west Hyderabad. Open readings, honest field notes, weekly workdays.">
+  <meta name="theme-color" content="#0A120F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A120F'/%3E%3Cpath d='M10 43h44M10 49h44' stroke='%23C8F24E' stroke-width='3'/%3E%3Ctext x='32' y='33' font-family='Georgia,serif' font-size='27' fill='%23E9E3D2' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,200..500;1,6..72,200..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="Neer — a lake is a neighbour, not a backdrop">
+  <meta property="og:description" content="1,400 residents measuring, planting, cleaning and arguing for one 22-acre lake in west Hyderabad — in public.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="og.svg">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="main.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Neer Collective","url":"https://neer.example/","description":"A citizen-led lake restoration collective in west Hyderabad. Public field journal, open water-quality readings and weekly volunteer workdays.","foundingDate":"2021","areaServed":{"@type":"Place","name":"Ralla Cheruvu, Hyderabad"},"email":"hello@neer.example"}
+  </script>
 </head>
 <body>
-  <main class="card">
-    <span class="badge">Temporary slot <span class="dot"></span> temp8</span>
-    <h1>Temp <em>8</em></h1>
-    <p>This repository is a temporary placeholder. The page is live and ready to be replaced with a real project.</p>
-    <a href="https://choudhary98akash.github.io/temp4/">See the main demo &rarr;</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="edge" aria-hidden="true"><span>Ralla Cheruvu · 17.4126° N · 78.4026° E · Field log 2021—2026</span></div>
+
+  <header class="topbar">
+    <a class="wordmark" href="index.html" aria-label="Neer — home"><b>NEER</b><small>Ralla Cheruvu · since 2021</small></a>
+    <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+      <a href="index.html" aria-current="page"><i>00</i>Home</a>
+      <a href="lake.html"><i>01</i>The Lake</a>
+      <a href="plan.html"><i>02</i>Plan</a>
+      <a href="data.html"><i>03</i>Data</a>
+      <a href="volunteer.html"><i>04</i>Volunteer</a>
+      <a href="notes.html"><i>05</i>Field Notes</a>
+      <a href="contact.html"><i>06</i>Contact</a>
+    </nav>
+    <div class="topbar-meta">
+      <span class="live"><b></b>Field log · Dec 2026</span>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-nav-toggle><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#0A2924"/>
+              <stop offset="55%" stop-color="#10352E"/>
+              <stop offset="100%" stop-color="#0B1310"/>
+            </linearGradient>
+            <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+              <stop offset="0" stop-color="#F4E7C7" stop-opacity=".8"/>
+              <stop offset="34%" stop-color="#E9D3A3" stop-opacity=".22"/>
+              <stop offset="100%" stop-color="#E9D3A3" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#173E36"/>
+              <stop offset="55%" stop-color="#0C1E19"/>
+              <stop offset="100%" stop-color="#07100D"/>
+            </linearGradient>
+            <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
+          </defs>
+          <rect width="1440" height="900" fill="url(#sky)"/>
+          <circle cx="1050" cy="352" r="330" fill="url(#glow)"/>
+          <circle cx="1050" cy="352" r="48" fill="#F5E9CC" opacity=".7"/>
+          <circle cx="1050" cy="352" r="120" fill="none" stroke="#F5E9CC" stroke-width="1" opacity=".12"/>
+          <circle cx="1050" cy="352" r="176" fill="none" stroke="#F5E9CC" stroke-width="1" opacity=".06"/>
+          <path d="M0 470 L70 462 L140 468 L220 452 L300 462 L380 448 L470 460 L560 444 L650 456 L760 440 L850 452 L950 438 L1040 450 L1140 436 L1240 450 L1340 442 L1440 450 L1440 512 L0 512 Z" fill="#081411" opacity=".92"/>
+          <g stroke="#06100D" stroke-width="2.4" opacity=".85">
+            <path d="M60 470 L55 420 M90 472 L98 414 M120 468 L112 430 M170 470 L182 424 M210 468 L200 436 M1270 468 L1262 414 M1310 470 L1322 424 M1360 468 L1350 430"/>
+          </g>
+          <g fill="#06100D" opacity=".9">
+            <path d="M240 470 q22 -30 44 0 q-16 -10 -44 0 Z"/>
+            <path d="M1180 468 q20 -26 40 0 q-14 -9 -40 0 Z"/>
+          </g>
+          <rect y="500" width="1440" height="400" fill="url(#water)"/>
+          <g fill="#F4E7C7" opacity=".13">
+            <ellipse cx="1050" cy="530" rx="86" ry="2"/>
+            <ellipse cx="1050" cy="558" rx="128" ry="1.8"/>
+            <ellipse cx="1030" cy="596" rx="72" ry="1.4"/>
+            <ellipse cx="1072" cy="642" rx="158" ry="1.6"/>
+            <ellipse cx="1020" cy="700" rx="94" ry="1.4"/>
+          </g>
+          <g stroke="#8FD6C8" fill="none" opacity=".13">
+            <path d="M80 634 q55 -6 110 0 t110 0 t110 0"/>
+            <path d="M620 690 q60 -5 120 0 t120 0"/>
+            <path d="M960 760 q70 -6 140 0 t140 0"/>
+            <path d="M180 806 q64 -5 128 0 t128 0"/>
+            <path d="M1040 840 q52 -4 104 0 t104 0"/>
+          </g>
+          <g stroke="#07120F" stroke-width="3" fill="none" opacity=".95">
+            <path d="M36 900 C 56 744 44 646 22 566"/>
+            <path d="M68 900 C 82 776 72 690 100 610"/>
+            <path d="M104 900 C 112 800 100 724 126 660"/>
+            <path d="M140 900 C 150 820 142 752 172 702"/>
+            <path d="M22 682 q-30 -26 -46 -60 M44 640 q34 -18 44 -52 M100 660 q-28 -22 -38 -54 M126 724 q34 -16 48 -46"/>
+          </g>
+          <g stroke="#07120F" stroke-width="2.6" fill="none" opacity=".9">
+            <path d="M1408 900 C 1390 760 1400 664 1422 588"/>
+            <path d="M1374 900 C 1360 790 1370 700 1346 628"/>
+            <path d="M1338 900 C 1328 816 1336 748 1308 696"/>
+            <path d="M1420 700 q28 -24 42 -56 M1394 648 q-32 -18 -42 -50 M1336 724 q-30 -16 -42 -44"/>
+          </g>
+          <g stroke="#E9E3D2" stroke-width="1.4" fill="none" opacity=".35">
+            <path d="M388 286 q9 -10 18 0 q9 -10 18 0"/>
+            <path d="M452 252 q7 -8 14 0 q7 -8 14 0"/>
+            <path d="M340 322 q6 -7 12 0 q6 -7 12 0"/>
+          </g>
+          <circle cx="330" cy="470" r="2" fill="#C8F24E" opacity=".5"/>
+          <circle cx="1240" cy="470" r="2" fill="#C8F24E" opacity=".4"/>
+        </svg>
+      </div>
+      <div class="hero-inner">
+        <div class="hero-kicker">
+          <span>Field log 07</span>
+          <span>Ralla Cheruvu · west Hyderabad</span>
+          <span>Updated 06 Dec 2026</span>
+        </div>
+        <h1 class="hero-title">A lake is a<br><em>neighbour</em>,<br><span class="outline">not a backdrop.</span></h1>
+        <div class="hero-foot">
+          <div>
+            <p class="hero-sub">We are 1,400 Hyderabad residents measuring, planting, cleaning and arguing for one 22-acre lake — in public.</p>
+            <div class="hero-actions">
+              <a class="btn btn-acid" href="volunteer.html">Join a workday <span class="arw" aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="data.html">See the data <span class="arw" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="hero-side">
+            <div class="depth" aria-hidden="true">
+              <span>0 m</span><i></i><span>1 m</span><i class="long"></i><span>2 m</span><i></i><span>3 m</span><i></i><span>4 m</span>
+            </div>
+            <aside class="specimen" aria-label="Field sample label RC-09, north bund, sampled 6 December 2026">
+              <div class="specimen-head"><b>Field specimen</b><span>RC-09</span></div>
+              <h3>Surface sample · north bund</h3>
+              <dl>
+                <dt>Sampled</dt><dd>06 Dec 2026</dd>
+                <dt>Dissolved O₂</dt><dd>5.8 mg/L</dd>
+                <dt>pH</dt><dd>7.4</dd>
+                <dt>Turbidity</dt><dd>18 NTU</dd>
+                <dt>Water temp.</dt><dd>24.1 °C</dd>
+              </dl>
+              <div class="signed"><span>Collected by<br>Sana K. · citizen scientist</span><span class="ring">Verified<br>lab · 08 Dec</span></div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Latest readings">
+      <ul>
+        <li><span class="tick-mark" aria-hidden="true"></span>Dissolved O₂ <b>5.8 mg/L</b></li>
+        <li>pH <b>7.4</b></li>
+        <li>Turbidity <b>18 NTU</b></li>
+        <li>Birds <b>46 species</b></li>
+        <li>Water <b>24.1 °C</b></li>
+        <li>Last sample <b>06 Dec 2026</b></li>
+        <li>Next workday <b>12 Dec · 06:30</b></li>
+      </ul>
+    </div>
+
+    <section class="section health" data-live>
+      <div class="wrap health-grid">
+        <div class="health-copy reveal">
+          <span class="tag">Lake health · composite index</span>
+          <h2 class="display">Fair, but not <em>fixed</em>.</h2>
+          <p class="lede">The lake is better than the fish-kill year and worse than our own target. Oxygen, clarity and bird life are sampled every fortnight — then published whether or not the number flatters us.</p>
+          <div class="meters">
+            <div class="meter">
+              <div class="meter-top"><span class="meter-label">Dissolved oxygen</span><span class="meter-val"><b>5.8</b> mg/L <span class="trend good">↗ +2.1</span></span></div>
+              <div class="meter-bar"><i style="--v:72%"></i></div>
+              <p class="meter-note">Surface reading, 07:10. Target 6.5 mg/L. Three readings below 5.0 this year.</p>
+            </div>
+            <div class="meter">
+              <div class="meter-top"><span class="meter-label">Clarity</span><span class="meter-val"><b>18</b> NTU <span class="trend good">↘ −11</span></span></div>
+              <div class="meter-bar"><i class="clay" style="--v:61%"></i></div>
+              <p class="meter-note">Lower is better. Still above the 10 NTU target after rain.</p>
+            </div>
+            <div class="meter">
+              <div class="meter-top"><span class="meter-label">Bird count</span><span class="meter-val"><b>46</b> species <span class="trend good">↗ +14</span></span></div>
+              <div class="meter-bar"><i class="glacier" style="--v:82%"></i></div>
+              <p class="meter-note">Monthly 30-minute count, same route, two observers. Not a census.</p>
+            </div>
+          </div>
+          <div class="section-foot">
+            <span class="fig">Fig. 01 — weight: oxygen 45 · clarity 30 · birds 25</span>
+            <a class="link-arrow" href="data.html">How we score it <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="gauge-panel reveal d1">
+          <div class="gauge-panel-top"><b>Instrument 01 · health</b><span>Ralla Cheruvu</span></div>
+          <div class="gauge" data-gauge="62" role="img" aria-label="Lake health score: 62 out of 100, rated Fair.">
+            <svg viewBox="0 0 280 280" aria-hidden="true" focusable="false">
+              <path class="gauge-track" d="M49.9 200 A104 104 0 1 1 230.1 200"/>
+              <path class="gauge-fill" data-gauge-arc d="M49.9 200 A104 104 0 1 1 230.1 200"/>
+              <g class="gauge-ticks" data-gauge-ticks></g>
+              <g class="gauge-needle" data-needle><line x1="140" y1="148" x2="140" y2="62"/></g>
+              <circle class="gauge-hub" cx="140" cy="148" r="6"/>
+            </svg>
+            <div class="gauge-read"><span class="gauge-state">Fair</span><span class="gauge-num" data-gauge-num>62</span><span class="gauge-den">out of 100</span></div>
+          </div>
+          <div class="gauge-foot"><span>Last scored <b>06 Dec 2026</b></span><span><b>+9</b> since 2023</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section phase-band">
+      <div class="wrap">
+        <div class="phase-head">
+          <div>
+            <span class="tag">Current phase</span>
+            <h2>Phase 03 — <em>inflow treatment</em></h2>
+          </div>
+          <a class="link-arrow" href="plan.html">The full plan <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="phase-grid">
+          <div class="phase-cell done">
+            <span class="pnum">01</span>
+            <h3>Desilt &amp; bund</h3>
+            <p>1.4 m of silt lifted from the central basin; the south bund rebuilt to 4.2 m.</p>
+            <span class="pstatus">Done · 2023</span>
+          </div>
+          <div class="phase-cell done">
+            <span class="pnum">02</span>
+            <h3>Wetland buffer</h3>
+            <p>1.8 ha of reeds and vetiver at two inlets; 61% survival after two monsoons.</p>
+            <span class="pstatus">Done · 2025</span>
+          </div>
+          <div class="phase-cell now">
+            <span class="pnum">03</span>
+            <h3>Inflow treatment</h3>
+            <p>Two silt traps built. The third is waiting on a drainage easement.</p>
+            <span class="pstatus">In progress · 40%</span>
+          </div>
+          <div class="phase-cell">
+            <span class="pnum">04</span>
+            <h3>Stewardship</h3>
+            <p>A paid caretaker, quarterly audits, and a rota that survives the founders.</p>
+            <span class="pstatus">Next · 2027</span>
+          </div>
+        </div>
+        <div class="phase-rule" style="--w:40%" aria-hidden="true"><i></i></div>
+        <div class="phase-rule-labels"><span>0% · Oct 2026</span><b>40% complete · 2 of 3 silt traps</b><span>100% · target Jun 2027</span></div>
+      </div>
+    </section>
+
+    <section class="section next">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="tag">Next workday</span>
+            <h2>Come get muddy on Saturday.</h2>
+          </div>
+          <p class="head-side">No experience, no fee, no forms at the gate. Gloves, bags and tools are already there. We stop before the heat turns.</p>
+        </div>
+        <div class="workday-card reveal">
+          <div class="date-block">
+            <span class="dow">Saturday</span>
+            <span class="day">12</span>
+            <span class="mon">Dec 2026</span>
+          </div>
+          <div class="workday-main">
+            <h3>Inflow survey &amp; reed planting</h3>
+            <dl class="workday-details">
+              <div><dt>Time</dt><dd>06:30 – 10:00</dd></div>
+              <div><dt>Meet</dt><dd>North bund gate, behind the water tank</dd></div>
+              <div><dt>Bring</dt><dd>Closed shoes, cap, 1 L water</dd></div>
+              <div><dt>Work</dt><dd>Plant 400 reed plugs; sample the north inlet</dd></div>
+            </dl>
+          </div>
+          <div class="workday-cta">
+            <span class="spots"><b>14 / 40</b>spots left</span>
+            <a class="btn btn-ink" href="volunteer.html">Reserve a spot <span class="arw" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <p class="next-note">Heat rule: work stops at 10:30 if the temperature passes 36 °C. Children under 14 need a guardian.</p>
+      </div>
+    </section>
+
+    <section class="section programs">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="tag">Three programs</span>
+            <h2>One lake, done properly.</h2>
+          </div>
+          <p class="head-side">Depth over scale. We are not opening a second lake, and we will not claim a hundred. Everything below happens inside the same 22 acres.</p>
+        </div>
+        <a class="program" href="lake.html">
+          <span class="pnum">01</span>
+          <h3>Wetland planting</h3>
+          <p>Reeds and vetiver along the north inlet. 2,400 plugs since 2023, 61% survival, and a hard lesson about monsoon timing.</p>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+        <a class="program" href="data.html">
+          <span class="pnum">02</span>
+          <h3>Citizen science</h3>
+          <p>Fortnightly oxygen, pH and turbidity readings by trained residents. One split sample a month goes to the university lab.</p>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+        <a class="program" href="volunteer.html">
+          <span class="pnum">03</span>
+          <h3>Cleanup &amp; outreach</h3>
+          <p>Third-Sunday sweeps, school walks, and the unglamorous work of chasing waste back to the drain it came from.</p>
+          <span class="go" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section stats-band">
+      <div class="wrap">
+        <div class="stats-head">
+          <h2>Four numbers we can <em>stand behind</em>.</h2>
+          <span class="fig">Fig. 02 — as of 06 Dec 2026</span>
+        </div>
+        <div class="stats-grid">
+          <div class="stat"><b>22</b><small>acres, one lake. No scale claims.</small><span>Area · surveyed 2021</span></div>
+          <div class="stat"><b>1,400</b><small>distinct volunteers since the first cleanup.</small><span>People · sign-in sheets</span></div>
+          <div class="stat"><b>68</b><small>logged workdays, including the wet ones.</small><span>Workdays · 2021–2026</span></div>
+          <div class="stat"><b>2.1</b><small>mg/L rise in dissolved oxygen, 2024→2026.</small><span>DO · surface samples</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section voices">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="tag">Voices from the bund</span>
+            <h2>The people who keep showing up.</h2>
+          </div>
+          <p class="head-side">Short quotes, published with permission. We do not pay for testimonials, and we do not edit out the ambivalence.</p>
+        </div>
+        <div class="voice-grid">
+          <div class="voice">
+            <blockquote>“I came for a cleanup. I stayed because the data was honest.”</blockquote>
+            <cite><b>Meera</b>Volunteer since 2023 · data crew</cite>
+          </div>
+          <div class="voice">
+            <blockquote>“My students now test water instead of memorising tests.”</blockquote>
+            <cite><b>Arjun</b>School teacher · Dhruv School</cite>
+          </div>
+          <div class="voice">
+            <blockquote>“The lake was where we dumped things. Now my son asks about the birds.”</blockquote>
+            <cite><b>Fatima</b>Resident · fourth colony</cite>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section honest">
+      <div class="wrap">
+        <div>
+          <span class="tag">Setback log · 05</span>
+          <h2>We publish <em>bad weeks</em> too.</h2>
+        </div>
+        <div>
+          <p>In August the floating wetland broke free in a monsoon surge and washed up against the south bund. We lost 300 plants and three weeks. The note is still on the site, in the same font as the wins.</p>
+          <div class="honest-link"><a class="link-arrow" href="notes.html">Read the field note <span aria-hidden="true">→</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section closing">
+      <div class="wrap closing-grid">
+        <div>
+          <span class="tag">Next workday · 12 Dec</span>
+          <h2>Show up.<br>Then <em>talk</em>.</h2>
+          <p>You do not need a degree, a donation, or an opinion about the drainage easement. You need closed shoes and three hours. We will handle the rest.</p>
+        </div>
+        <div class="closing-card">
+          <span class="fig">Permit slip · WD-68</span>
+          <div class="big-date">Sat <span>12</span> Dec</div>
+          <p class="where">06:30 – 10:00<br>North bund gate, behind the water tank<br>Ralla Cheruvu · west Hyderabad</p>
+          <a class="btn btn-acid" href="volunteer.html">Reserve a spot <span class="arw" aria-hidden="true">↗</span></a>
+          <span class="spots"><b>14 / 40</b>spots left</span>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-word" aria-hidden="true">NEER</div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <p>A public field journal for Ralla Cheruvu, a 22-acre urban lake in west Hyderabad. Science, volunteers, and the awkward middle of restoration.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <a href="lake.html">The lake</a>
+          <a href="plan.html">Restoration plan</a>
+          <a href="data.html">Live data</a>
+          <a href="volunteer.html">Volunteer</a>
+          <a href="notes.html">Field notes</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Find us</h4>
+          <p>North bund gate<br>Ralla Cheruvu<br>Road No. 12<br>West Hyderabad 500086</p>
+        </div>
+        <div class="footer-col">
+          <h4>Coordinates</h4>
+          <p>17.4126° N<br>78.4026° E<br><br>hello@neer.example<br>press@neer.example</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Neer Collective · A design demo</span>
+        <span class="demo-dot">Fictional place, readings and outcomes. Forms do not submit.</span>
+        <a href="#main">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
